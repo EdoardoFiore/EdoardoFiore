@@ -1,11 +1,13 @@
-# 💫 About Me:
-Might not look like much on the surface.. but something it's going on underneath.<br><br>Working on self utilities<br>Developing skills in coding<br>Abusing vibe coding
+<img src="https://raw.githubusercontent.com/EdoardoFiore/EdoardoFiore/main/header.svg" width="100%" alt="Blueprint Title Block">
 
+<br/>
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![AMD](https://img.shields.io/badge/AMD-%23000000.svg?style=for-the-badge&logo=amd&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=EdoardoFiore&theme=gotham&hide_border=false&include_all_commits=false&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=EdoardoFiore&theme=gotham&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=EdoardoFiore&theme=gotham&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
+<img src="https://raw.githubusercontent.com/EdoardoFiore/EdoardoFiore/main/about.svg" width="100%" alt="Blueprint Notes & Properties">
 
+<br/>
+
+<img src="https://raw.githubusercontent.com/EdoardoFiore/EdoardoFiore/main/skills.svg" width="100%" alt="Blueprint Parts List">
+
+<br/>
+
+<img src="https://ryme.md/api/render/blueprint-github-stats?u=EdoardoFiore&bg=0e3a6e&fg=f1ece1&accent=ffffff&muted=7d9fc4" width="100%" alt="Blueprint Activity Sheet">
